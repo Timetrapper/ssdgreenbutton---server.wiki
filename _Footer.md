@@ -1,0 +1,1 @@
+Developed in collaboration with Plasmatic Technologies Inc. - plasmatic.ai
