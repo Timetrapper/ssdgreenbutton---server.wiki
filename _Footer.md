@@ -1,1 +1,1 @@
-Developed in collaboration with **Plasmatic Technologies Inc.** - [plasmatic.ai](plasmatic.ai)
+Developed in collaboration with **Plasmatic Technologies Inc.** - https://www.plasmatic.ai/
