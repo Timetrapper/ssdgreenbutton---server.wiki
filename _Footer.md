@@ -1,1 +1,1 @@
-Developed in collaboration with Plasmatic Technologies Inc. - plasmatic.ai
+Developed in collaboration with **Plasmatic Technologies Inc.** - [plasmatic.ai](plasmatic.ai)
