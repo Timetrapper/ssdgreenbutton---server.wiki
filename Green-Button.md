@@ -6,7 +6,22 @@ Green Button is based on the Energy Services Provider Interface (ESPI). The ESPI
 
 1. a common XML format for energy usage information
 
-2. a data exchange protocol which allows for the automatic transfer of data from a utility to a third party based on customer authorization
+2. a data exchange protocol which allows for the automatic transfer of data from a utility to a third party based on customer authorization.
+
+
+### Download My Data
+
+Customers can log into their account on the utility website and click the green button. They will be asked to select the standardized download format. Provided the customer has the energy use history to do so, up to 13 months of data can be downloaded.
+
+Customers then save the data as a file on their computer. Once the data is downloaded it can also be shared or used with third party Green Button Applications.
+
+
+### Connect My Data
+
+A new capability which allows customers to grant third party developers and service providers direct access to their Green Button data.
+
+Access is granted for a specified period of time, and customer has the right to revoke third party access at any time.
+
 
 ### Links
 
