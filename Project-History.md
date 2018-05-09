@@ -25,7 +25,7 @@ Data for this project is stored and managed through a Node.js server. The data i
 
 The platform implements multi-user support so that different users could use it for fetching Green Button data but does not require any authentication to demonstrate this. The data model saved in the local database is structured in such a way to allow for the data to be searchable for each user and within the time series for the user (eg, show energy use for a particular time frame).
 
-## Front facing APIs
+## Front Facing APIs
 
 A user-facing API was designed to allow for a client app to create graphs or tables showing the energy data. APIs allow for fetching data by the user and also current period, historical periods, and different ranges of dates.
 
