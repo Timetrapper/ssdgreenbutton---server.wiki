@@ -1,6 +1,5 @@
+<p>
 var mongoose = require("mongoose");
-
-//var IntervalReading = require("./intervalReading");
 
 var AccountSchema = new mongoose.Schema({
     feed: {
@@ -78,3 +77,4 @@ var AccountSchema = new mongoose.Schema({
 });
 
 var Account = module.exports = mongoose.model('Account', AccountSchema, 'greenbuttondata'); 
+</p>
