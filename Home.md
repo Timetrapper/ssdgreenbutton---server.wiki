@@ -1,6 +1,8 @@
+<p align="center">
 # Welcome to the ssdgreenbutton wiki!
 
 ![Green Button Logo](https://github.com/Timetrapper/ssdgreenbutton/blob/master/client/src/green-button.png)
+</p>
 
 Here you'll find additional development information and links to useful projects and sites.
 
