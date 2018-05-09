@@ -15,7 +15,7 @@ This project taps into the Green Button initiative which is an industry led effo
 The Plasmatic-BCIT project delivery ideally is an engine that accepts Green Button data from both static and API sources. Consumers can use this application to report on their data usage.
 
 This goal of the project was to have two components for data gathering: Download My Data and Connect My Data.
-Connect My Data was eventually recused from "essential " to "nice to have," due to a lack of implementation in the industry and the sporadic functionality of the [Green Button API](http://energyos.github.io/OpenESPI-GreenButton-API-Documentation/API/).
+Connect My Data was eventually reduced from "essential " to "nice to have," due to a lack of implementation in the industry and the sporadic functionality of the [Green Button API](http://energyos.github.io/OpenESPI-GreenButton-API-Documentation/API/).
 
 Download My Data requires a user to download their energy data as an XML file that can be uploaded to another service for processing and other services.
 
