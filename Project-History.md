@@ -14,23 +14,21 @@ This project taps into the Green Button initiative which is an industry led effo
 
 The Plasmatic-BCIT project delivery ideally is an engine that accepts Green Button data from both static and API sources. Consumers can use this application to report on their data usage.
 
-This project will have two components for data gathering: Download My Data and Connect My Data.
+This goal of the project was to have two components for data gathering: Download My Data and Connect My Data.
+Connect My Data was eventually recused from "essential " to "nice to have," due to a lack of implementation in the industry and the sporadic functionality of the [Green Button API](http://energyos.github.io/OpenESPI-GreenButton-API-Documentation/API/).
 
 Download My Data requires a user to download their energy data as an XML file that can be uploaded to another service for processing and other services.
 
-Connect My Data allows for automation of the data download directly to the aggregation service by the users authorizing the aggregation service to fetch the data on their behalf.
-
 ## Platform
-Data for this project could be stored and managed through a Node.js server or using AWS Lambdas to implement a serverless design. The data should be stored locally in a database such as mongoDB or using AWS DynamoDB for cloud hosted.
 
-The platform should implement multi-user support so that different users could use it for fetching Green Button data but does not require any authentication to demonstrate this. The data model saved in the local database should be structured in such a way to allow for the data to be searchable for each user and within the time series for the user (eg, show energy use for a particular time frame).
+Data for this project is stored and managed through a Node.js server. The data is stored locally or remotely in a mongoDB database.
 
-To allow for future use of the project the data transformations of the Green Button data should be done in a library that can be used in other applications.
+The platform implements multi-user support so that different users could use it for fetching Green Button data but does not require any authentication to demonstrate this. The data model saved in the local database is structured in such a way to allow for the data to be searchable for each user and within the time series for the user (eg, show energy use for a particular time frame).
 
 ## Front facing APIs
 
-A user facing API should be designed to allow for a client app to create graphs or tables showing the energy data.APIs should allow for fetching data by user and also current period, historical periods, and different ranges of dates. If the XML contains different time resolutions being able to present such detail would also be desirable.
+A user-facing API was designed to allow for a client app to create graphs or tables showing the energy data. APIs allow for fetching data by the user and also current period, historical periods, and different ranges of dates.
 
 ## Client Application
 
-A simple client application should be developed to demonstrate the visualization of the data and use of the APIs.
+A simple React client application was developed to demonstrate the visualization of the data and use of the APIs.
