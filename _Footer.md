@@ -1,1 +1,1 @@
-Developed in collaboration with **[Plasmatic Technologies Inc.](https://www.plasmatic.ai/)**
+Developed by BCIT SSD 2018 students in collaboration with **[Plasmatic Technologies Inc.](https://www.plasmatic.ai/)**
