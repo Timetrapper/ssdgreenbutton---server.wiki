@@ -1,5 +1,4 @@
-<p>
-var mongoose = require("mongoose");
+```var mongoose = require("mongoose");
 
 var AccountSchema = new mongoose.Schema({
     feed: {
@@ -76,5 +75,5 @@ var AccountSchema = new mongoose.Schema({
     }
 });
 
-var Account = module.exports = mongoose.model('Account', AccountSchema, 'greenbuttondata'); 
-</p>
+var Account = module.exports = mongoose.model('Account', AccountSchema, 'greenbuttondata');
+```
