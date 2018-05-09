@@ -1,4 +1,4 @@
-`
+> 
 var AccountSchema = new mongoose.Schema({
     feed: {
         id: {
@@ -73,4 +73,3 @@ var AccountSchema = new mongoose.Schema({
         }]
     }
 });
-`
