@@ -1,8 +1,12 @@
-[nivo](http://nivo.rocks/#/) is the data visualization library in our React front end. It provides a rich set of components, built on top of the d3 and Reactjs libraries.
+[nivo](http://nivo.rocks/#/) is the data visualization library in our React front end. It provides a rich set of components, built on top of the d3 and React libraries.
+
+
+### Components
+
 
 ### Links
 
-Library: http://nivo.rocks/#/bar
+Component : http://nivo.rocks/#/bar
 
 Stoybook: http://nivo.rocks/storybook/
 
